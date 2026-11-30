@@ -1,3 +1,12 @@
+# 30 Kasım 2026 notu (Pazartesi çalışması)
+- Belge okundu (50.204 karakter). Haber taraması (3 arama): acil haber yok. Bulunan haberler eski (MEB-ÖSYM yeni soru modeli çalıştayı 28 Kasım 2025; ortak yazılı takvimi 10 Eylül 2026; YKS 2027 takvimi 28 Ekim 2026). Takipçi 1.114. Hesapta aktif hikâye yok. Son hikâye 12 Kasım; 48 saat kuralı 18 gündür bozuk.
+- Hikâye yayın görevi YİNE KURULAMADI (9. kez): create_trigger "kullanıcı onayı gerekli". Hazır görsel: hikaye/2026-11-27-yks-2027-takvim.jpg (raw 200, 252.001 bayt, bu çalışmada gözle kontrol edildi; sonuç tarihi 21 Temmuz 2027 iki haberde ÖSYM takvimine dayanıyor, birinde 'planlanıyor' deniyor). Görev adı hazır: "IG yayın — Hikâye — Pzt 30 Kasım 12:00 — YKS 2027 takvimi". Doğucan canlı mesajda onay verirse Şablon 3 ile hemen kurulur.
+- Pazartesi analizi: son 30 gönderi alındı. Reel erişim medyanı 1.188 (16 reel), kaydırmalı/tek görsel erişim medyanı 64 (12 gönderi, toplam 4 paylaşım, 7 kaydetme). Y3'e göre başarılı reel: 7 / 16. En çok erişim: 19 Kasım 2021 TYT vazo (4.694 erişim, 78 kaydetme, 25 paylaşım). Hesap düzeyi follower_count 23-29 Kasım toplamı +24.
+- Banka: 4 klasör, 1 kullanıldı. Kullanılmamış 3, ama bolunebilme-kurallari ve yuzde-uc-kisa-yol içerik sınırını ihlal ediyor (kural ve kısa yol öğretiyor). Kullanılabilir: sadece ayt-matematik-ortalamasi. Yeni banka içeriği üretilmedi (yayın görevi kurulamıyor).
+- Y2 reel paketi Cumartesi 5 Aralık'ta. Pazar 6 Aralık kaydırmalısı için yeni konu seçilmeli (LGS Tablo 8 biçimi bırakıldı, 27 Kasım notu).
+- UYARI: Bu dosyayı okurken önbellek yerine GitHub API (contents) kullan.
+
+---
 # 28 Kasım 2026 notu (Cumartesi çalışması)
 - Belge okundu (50.219 karakter). Haber taraması (3 arama): acil haber yok. Takipçi 1.107 (27 Kasım: 1.102). Hesapta aktif hikâye yok. Doğucan 12-27 Kasım her gün 19:3x'te reel paylaştı (27 Kasım: oran orantı).
 - Hikâye yayın görevi KURULAMADI (8. kez): create_trigger "kullanıcı onayı gerekli". Hazır görsel: hikaye/2026-11-27-yks-2027-takvim.jpg (raw 200). Doğucan canlı mesajda onay verirse Şablon 3 ile kurulur (Cmt 28 Kasım 19:00 veya Paz 29 Kasım 12:00).

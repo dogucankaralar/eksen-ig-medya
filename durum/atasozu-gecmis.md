@@ -1,0 +1,13 @@
+# KULLANILAN SÖZLER
+
+"Günün atasözü ve deyimi" görevi bu dosyayı okur ve sonuna satır ekler. Elle sohbette verilen sözler de buraya eklenir. İlk 6 kaydın tarihleri kesin değil.
+Biçim: - YYYY-AA-GG | <A veya B> | <söz> | karşıt: <karşıt söz>
+
+- 2026-11 | A | Okkanın altına gitmek | karşıt: ?
+- 2026-11 | A | Kantarın topunu kaçırmak | karşıt: ?
+- 2026-11 | ? | Azıcık aşım kaygısız (veya ağrısız) başım | karşıt: ?
+- 2026-11 | ? | Ak akçe kara gün içindir | karşıt: ?
+- 2026-11 | ? | Sükût ikrardan gelir | karşıt: ?
+- 2026-11 | ? | Ağustosta gölge kovan, zemheride karnını ovar | karşıt: ?
+- 2026-12-02 | A | Ağır ol, batman gel | karşıt: Ağlamayan çocuğa meme vermezler
+- 2026-12-04 | B | Ateş olsa cirmi kadar yer yakar | karşıt: Düşmanın karınca ise de hor bakma

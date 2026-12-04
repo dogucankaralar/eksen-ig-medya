@@ -12,3 +12,4 @@ Biçim: - YYYY-AA-GG | <A veya B> | <söz> | karşıt: <karşıt söz>
 - 2026-12-02 | A | Ağır ol, batman gel | karşıt: Ağlamayan çocuğa meme vermezler
 - 2026-12-03 | B | Ateş olsa cirmi kadar yer yakar | karşıt: ?
 - 2026-12-04 | B | Ateş olsa cirmi kadar yer yakar (tekrar) | karşıt: Düşmanın karınca ise de hor bakma
+- 2026-12-04 | A | Arşınına göre bez vermek | karşıt: Dost acı söyler

@@ -16,3 +16,4 @@ Biçim: - YYYY-AA-GG | <A veya B> | <söz> | karşıt: <karşıt söz>
 - 2026-12-05 | B | Su küçüğün, söz (veya sofra) büyüğün | karşıt: Akıl yaşta değil baştadır
 - 2026-12-06 | A | Dirhemle söylemek (veya konuşmak) | karşıt: Derdini söylemeyen (veya anlatmayan) derman bulamaz
 - 2026-12-07 | B | Ölüm var dirim var | karşıt: Kefenin cebi yok
+- 2026-12-08 | A | Arpa verilmeyen at, kamçı zoruyla yürümez | karşıt: Dayak cennetten çıkmıştır

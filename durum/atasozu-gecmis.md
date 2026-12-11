@@ -19,3 +19,4 @@ Biçim: - YYYY-AA-GG | <A veya B> | <söz> | karşıt: <karşıt söz>
 - 2026-12-08 | A | Arpa verilmeyen at, kamçı zoruyla yürümez | karşıt: Dayak cennetten çıkmıştır
 - 2026-12-09 | B | Zürefanın düşkünü, beyaz giyer kış günü | karşıt: Dost başa, düşman ayağa bakar
 - 2026-12-10 | A | Okka her yerde dört yüz dirhem | karşıt: Her yiğidin bir yoğurt yiyişi vardır
+- 2026-12-11 | B | Eski çamlar bardak oldu | karşıt: Eski köye yeni âdet getirme

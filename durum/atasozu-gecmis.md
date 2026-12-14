@@ -69,6 +69,63 @@ Bu bölümdeki sözler henüz gönderilmedi. Günlük görev, bugünün tarihli 
 * Bugünün görevi: Bu sözü bugün bir kez kullan. Örnek: "Bütün kâğıtları karalayıp murdar etme, yarın deneme için lazım."
 * Kaynaklar: [TDK: murdar etmek](https://sozluk.gov.tr/gts?ara=murdar%20etmek), [TDK: murdar](https://sozluk.gov.tr/gts?ara=murdar), [TDK: mundar](https://sozluk.gov.tr/gts?ara=mundar), [TDK: sakla samanı, gelir zamanı](https://sozluk.gov.tr/gts?ara=sakla%20saman%C4%B1%2C%20gelir%20zaman%C4%B1), [Webtekno: yanlış bilinen sözler](https://www.webtekno.com/yanlis-bilinen-deyim-atasozleri-h144709.html)
 
+### 2026-12-22 | A | Pula dönmek | karşıt: Altın yere düşmekle pul olmaz
+**Pula dönmek** (deyim)
+* Anlamı: Değersizleşmek.
+* Eski kelime: pul, akçeden küçük metal paradır (Farsça pūl).
+* Karşıt söz: *Altın yere düşmekle pul olmaz.* Üstün nitelikli kişinin değeri, bulunduğu yerden uzaklaştırılmasıyla azalmaz. Hangisi ne zaman doğru?
+* Bugünün görevi: Bu sözü bugün bir kez kullan. Örnek: "Enflasyonla eski harçlıklar pula döndü."
+* Kaynaklar: [TDK: pula dönmek](https://sozluk.gov.tr/gts?ara=pula%20d%C3%B6nmek), [TDK: pul](https://sozluk.gov.tr/gts?ara=pul), [TDK: altın yere düşmekle pul olmaz](https://sozluk.gov.tr/gts?ara=alt%C4%B1n%20yere%20d%C3%BC%C5%9Fmekle%20pul%20olmaz)
+
+### 2026-12-23 | B | Hatasıyla savabıyla | karşıt: Kusur aramak
+**Hatasıyla savabıyla** (deyim)
+* Anlamı: Yanlışlarıyla doğrularıyla, her şeyiyle.
+* Eski kelime: savap, doğru demektir (Arapça ṣavāb).
+* Yanlış kullanım: TDK'daki biçim "hatasıyla savabıyla"dır; sık duyulan "hatasıyla sevabıyla" yanlıştır.
+* Karşıt söz: *Kusur aramak.* Birinin yanlışını, eksikliğini aramak. Hangisi ne zaman doğru?
+* Bugünün görevi: Bu sözü bugün bir kez kullan. Örnek: "İlk denemeni hatasıyla savabıyla kabul et, sonra düzeltiriz."
+* Kaynaklar: [TDK: hatasıyla savabıyla](https://sozluk.gov.tr/gts?ara=hatas%C4%B1yla%20savab%C4%B1yla), [TDK: savap](https://sozluk.gov.tr/gts?ara=savap), [TDK: kusur aramak](https://sozluk.gov.tr/gts?ara=kusur%20aramak), [Gzt: yanlış bilinen deyimler](https://www.gzt.com/jurnalist/yanlis-bilinen-deyimler-ve-atasozleri-2494553)
+
+### 2026-12-24 | A | Beş paralık etmek | karşıt: Gülme komşuna, gelir başına
+**Beş paralık etmek** (deyim)
+* Anlamı: Zor durumda bırakmak, dile düşürmek, rezil etmek.
+* Eski kelime: para, burada kuruşun kırkta biri olan eski bir paradır (Farsça pāre).
+* Karşıt söz: *Gülme komşuna, gelir başına.* Birinin başına gelen kötü bir durum senin de başına gelebilir. Hangisi ne zaman doğru?
+* Bugünün görevi: Bu sözü bugün bir kez kullan. Örnek: "Herkesin önünde notunu okuyarak onu beş paralık etme."
+* Kaynaklar: [TDK: beş paralık etmek](https://sozluk.gov.tr/gts?ara=be%C5%9F%20paral%C4%B1k%20etmek), [TDK: para](https://sozluk.gov.tr/gts?ara=para), [TDK: gülme komşuna, gelir başına](https://sozluk.gov.tr/gts?ara=g%C3%BClme%20kom%C5%9Funa%2C%20gelir%20ba%C5%9F%C4%B1na)
+
+### 2026-12-25 | B | Atlar tepişir, arada eşekler ezilir | karşıt: Ne şiş yansın ne kebap
+**Atlar tepişir, arada eşekler ezilir** (atasözü)
+* Anlamı: Büyüklerin çatışmasından küçükler zarar görür. TDK bu sözü kaba konuşmaya ait sayar.
+* Yanlış kullanım: Doğrusu "Atlar tepişir, arada eşekler ezilir"; filler ve çimenle kurulan biçim bu atasözü değildir.
+* Karşıt söz: *Ne şiş yansın ne kebap.* İki taraf da gücendirilmesin veya korunsun. Hangisi ne zaman doğru?
+* Bugünün görevi: Bu sözü bugün bir kez kullan. Örnek: "Yöneticiler tartıştı, atlar tepişir, arada eşekler ezilir; fazla mesaiyi biz yaptık."
+* Kaynaklar: [TDK: atlar tepişir, arada eşekler ezilir](https://sozluk.gov.tr/gts?ara=atlar%20tepi%C5%9Fir%2C%20arada%20e%C5%9Fekler%20ezilir), [TDK: ne şiş yansın ne kebap](https://sozluk.gov.tr/gts?ara=ne%20%C5%9Fi%C5%9F%20yans%C4%B1n%20ne%20kebap), [Webtekno: yanlış bilinen sözler](https://www.webtekno.com/yanlis-bilinen-deyim-atasozleri-h144709.html)
+
+### 2026-12-26 | A | Kıratını ölçmek | karşıt: Kusursuz dost arayan dostsuz kalır
+**Kıratını ölçmek** (deyim)
+* Anlamı: Değerini biçmek, kıymetini belirlemek.
+* Eski kelime: kırat, elmas ve zümrüt gibi değerli taşların tartısında kullanılan 0,20043 gramlık ağırlık birimidir (Arapça ḳīrāṭ).
+* Karşıt söz: *Kusursuz dost arayan dostsuz kalır.* Kusursuz kişi olmadığı için kusursuz dost arayan kimse dostsuz kalır. Hangisi ne zaman doğru?
+* Bugünün görevi: Bu sözü bugün bir kez kullan. Örnek: "Yeni kaynağın kıratını ölçmek için önce bir deneme çözelim."
+* Kaynaklar: [TDK: kıratını ölçmek](https://sozluk.gov.tr/gts?ara=k%C4%B1rat%C4%B1n%C4%B1%20%C3%B6l%C3%A7mek), [TDK: kırat](https://sozluk.gov.tr/gts?ara=k%C4%B1rat), [TDK: kusursuz dost arayan dostsuz kalır](https://sozluk.gov.tr/gts?ara=kusursuz%20dost%20arayan%20dostsuz%20kal%C4%B1r)
+
+### 2026-12-27 | B | Güzele bakmak sevaptır | karşıt: Güzellik ondur, dokuzu dondur
+**Güzele bakmak sevaptır** (söz)
+* Anlamı: Güzele bakarken Tanrı'nın neler yarattığını düşünür ve büyüklüğünü anlarız.
+* Yanlış kullanım: Bazı "yanlış bilinen sözler" listeleri doğrusunun "Güzel bakmak sevaptır" olduğunu yazar; TDK'da söz "güzele bakmak sevaptır" biçimindedir.
+* Karşıt söz: *Güzellik ondur, dokuzu dondur.* Güzelliğin büyük bir kısmı giyimle sağlanır. Hangisi ne zaman doğru?
+* Bugünün görevi: Bu sözü bugün bir kez kullan. Örnek: "Gün batımını seyrediyorum, güzele bakmak sevaptır."
+* Kaynaklar: [TDK: güzele bakmak sevaptır](https://sozluk.gov.tr/gts?ara=g%C3%BCzele%20bakmak%20sevapt%C4%B1r), [TDK: güzellik ondur, dokuzu dondur](https://sozluk.gov.tr/gts?ara=g%C3%BCzellik%20ondur%2C%20dokuzu%20dondur), [Onedio: yanlış bildiğimiz sözler](https://onedio.com/haber/yanlis-bildigimiz-17-atasozu-ve-deyim-355324)
+
+### 2026-12-28 | A | Kantara çekmek (veya vurmak) | karşıt: Görünen köy kılavuz istemez
+**Kantara çekmek (veya vurmak)** (deyim)
+* Anlamı: Bir şeyi tartmak; mecaz olarak birini sınamak.
+* Eski kelime: kantar, bir kaldıraç koluna bağlı ibrenin sapmasıyla kütle tartan araçtır (Arapça ḳinṭār).
+* Karşıt söz: *Görünen köy kılavuz istemez.* Ne kadar gizlense de gerçekler ortadadır. Hangisi ne zaman doğru?
+* Bugünün görevi: Bu sözü bugün bir kez kullan. Örnek: "Yeni öğrenciyi ilk derste kantara vurmadan programını yazmam."
+* Kaynaklar: [TDK: kantara çekmek (veya vurmak)](https://sozluk.gov.tr/gts?ara=kantara%20%C3%A7ekmek%20%28veya%20vurmak%29), [TDK: kantar](https://sozluk.gov.tr/gts?ara=kantar), [TDK: görünen köy kılavuz istemez](https://sozluk.gov.tr/gts?ara=g%C3%B6r%C3%BCnen%20k%C3%B6y%20k%C4%B1lavuz%20istemez)
+
 ## KAYITLAR
 
 - 2026-11 | A | Okkanın altına gitmek | karşıt: ?

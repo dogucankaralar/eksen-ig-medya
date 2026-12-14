@@ -22,3 +22,4 @@ Biçim: - YYYY-AA-GG | <A veya B> | <söz> | karşıt: <karşıt söz>
 - 2026-12-11 | B | Eski çamlar bardak oldu | karşıt: Eski köye yeni âdet getirme
 - 2026-12-12 | A | Endazeyi kaçırmak | karşıt: Ya devlet başa ya kuzgun leşe
 - 2026-12-13 | B | Göz var, izan var | karşıt: İnsanın alacası içinde, hayvanın alacası dışında
+- 2026-12-14 | A | İki dirhem bir çekirdek | karşıt: Aba altında er yatar

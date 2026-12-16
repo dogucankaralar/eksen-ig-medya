@@ -149,3 +149,4 @@ Bu bölümdeki sözler henüz gönderilmedi. Günlük görev, bugünün tarihli 
 - 2026-12-13 | B | Göz var, izan var | karşıt: İnsanın alacası içinde, hayvanın alacası dışında
 - 2026-12-14 | A | İki dirhem bir çekirdek | karşıt: Aba altında er yatar
 - 2026-12-15 | B | Eşek hoşaftan ne anlar (suyunu içer, tanesini bırakır) | karşıt: Gönül kimi severse güzel odur
+- 2026-12-16 | A | Zırnık (bile) vermemek | karşıt: Yarım elma, gönül (hatır) alma

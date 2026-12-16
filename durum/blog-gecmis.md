@@ -9,3 +9,4 @@
 - 2026-11-25 | 2027 YKS Ne Zaman? TYT, AYT Tarihi ve Başvuru Takvimi | 2027 yks ne zaman | content/blog/2027-yks-ne-zaman.mdx | durum: yayımlandı 2026-11-25 https://www.eksenmatematik.com/blog/2027-yks-ne-zaman
 - 2026-12-02 | LGS'ye 6 Ay Kala Nasıl Çalışılır? Ay Ay Plan ve Takvim | lgs'ye 6 ay kala | content/blog/lgsye-6-ay-kala-nasil-calisilir.mdx | durum: yayımlandı 2026-12-02 https://www.eksenmatematik.com/blog/lgsye-6-ay-kala-nasil-calisilir
 - 2026-12-09 | AYT Matematik Kaç Soru? Süre, Geometri ve Puan Ağırlığı | ayt matematik kaç soru | content/blog/ayt-matematik-kac-soru.mdx | durum: yayımlandı 2026-12-09 https://www.eksenmatematik.com/blog/ayt-matematik-kac-soru
+- 2026-12-16 | 2027 MSÜ Ne Zaman? Başvuru, Sınav Tarihi ve Soru Sayısı | 2027 msü ne zaman | content/blog/2027-msu-ne-zaman.mdx | durum: taslak

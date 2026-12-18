@@ -151,3 +151,4 @@ Bu bölümdeki sözler henüz gönderilmedi. Günlük görev, bugünün tarihli 
 - 2026-12-15 | B | Eşek hoşaftan ne anlar (suyunu içer, tanesini bırakır) | karşıt: Gönül kimi severse güzel odur
 - 2026-12-16 | A | Zırnık (bile) vermemek | karşıt: Yarım elma, gönül (hatır) alma
 - 2026-12-17 | B | Zemheri zürefası | karşıt: Atın ölümü arpadan olsun
+- 2026-12-18 | A | Mihenge vurmak | karşıt: Bahşiş atın dişine (veya yaşına) bakılmaz

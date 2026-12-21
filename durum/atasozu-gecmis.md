@@ -154,3 +154,4 @@ Bu bölümdeki sözler henüz gönderilmedi. Günlük görev, bugünün tarihli 
 - 2026-12-18 | A | Mihenge vurmak | karşıt: Bahşiş atın dişine (veya yaşına) bakılmaz
 - 2026-12-19 | B | Ne idiği belirsiz | karşıt: Sorma kişinin aslını, sohbetinden bellidir
 - 2026-12-20 | A | Nalıncı keseri gibi kendine yontmak | karşıt: Komşunu iki inekli iste ki kendin bir inekli olasın
+- 2026-12-21 | B | Su uyur, düşman uyumaz | karşıt: Korkunun ecele faydası yoktur

@@ -155,3 +155,4 @@ Bu bölümdeki sözler henüz gönderilmedi. Günlük görev, bugünün tarihli 
 - 2026-12-19 | B | Ne idiği belirsiz | karşıt: Sorma kişinin aslını, sohbetinden bellidir
 - 2026-12-20 | A | Nalıncı keseri gibi kendine yontmak | karşıt: Komşunu iki inekli iste ki kendin bir inekli olasın
 - 2026-12-21 | B | Su uyur, düşman uyumaz | karşıt: Korkunun ecele faydası yoktur
+- 2026-12-22 | A | Keseye danış, pazarlığa sonra giriş | karşıt: Borç yiğidin kamçısıdır

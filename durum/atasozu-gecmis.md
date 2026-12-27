@@ -160,3 +160,4 @@ Bu bölümdeki sözler henüz gönderilmedi. Günlük görev, bugünün tarihli 
 - 2026-12-24 | A | Ayvaz, kasap hep bir hesap | karşıt: Ucuz etin yahnisi yavan (veya tatsız) olur
 - 2026-12-25 | B | Felekten bir gün (veya gece) çalmak | karşıt: Emek olmadan yemek olmaz
 - 2026-12-26 | A | Korkak bezirgân ne kâr eder ne zarar (veya ziyan) | karşıt: Dimyat'a pirince giderken evdeki bulgurdan olmak
+- 2026-12-27 | B | Akıllı köprü arayıncaya dek deli suyu geçer | karşıt: Sabreden derviş muradına ermiş

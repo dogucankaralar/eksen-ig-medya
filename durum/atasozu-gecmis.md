@@ -163,3 +163,4 @@ Bu bölümdeki sözler henüz gönderilmedi. Günlük görev, bugünün tarihli 
 - 2026-12-27 | B | Akıllı köprü arayıncaya dek deli suyu geçer | karşıt: Sabreden derviş muradına ermiş
 - 2026-12-28 | A | Aba vakti aba, yaba vakti yaba | karşıt: Geç olsun da güç olmasın
 - 2026-12-29 | B | Kısa kes Aydın havası olsun | karşıt: İnsan konuşa konuşa, hayvan koklaşa koklaşa
+- 2026-12-30 | A | Elden gelen öğün olmaz, o da vaktinde bulunmaz | karşıt: Bir elin nesi var, iki elin sesi var

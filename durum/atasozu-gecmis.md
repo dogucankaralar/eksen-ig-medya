@@ -165,3 +165,4 @@ Bu bölümdeki sözler henüz gönderilmedi. Günlük görev, bugünün tarihli 
 - 2026-12-29 | B | Kısa kes Aydın havası olsun | karşıt: İnsan konuşa konuşa, hayvan koklaşa koklaşa
 - 2026-12-30 | A | Elden gelen öğün olmaz, o da vaktinde bulunmaz | karşıt: Bir elin nesi var, iki elin sesi var
 - 2026-12-31 | B | İnce eleyip (veya eğirip) sık dokumak | karşıt: Demir tavında dövülür
+- 2027-01-01 | A | Kaz gelen yerden tavuk esirgenmez | karşıt: Bugünkü tavuk yarınki kazdan iyidir
